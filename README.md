@@ -8,7 +8,6 @@
 - English
 
 # Setup
-- Laptop: ASUS TUF Gaming A15 FA507RM_FA507RM (cyan edition)
 - Gentoo with [Hyprland](https://hypr.land/)
 
 # Projects
