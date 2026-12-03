@@ -1,11 +1,11 @@
 # Contact me via:
 - discord: `hukening`(primary)
 - email: `hukening81@gmail.com` (check irregularly)
-- GPG Key: `17C80923EC53B89B`
+- GPG Key: `5026FE6F5649BFA4BA72F3301F70EDEEDADF128D`
 
 # Language
 - Mandrain
-- English (messaging is fine, but not conversation)
+- English
 
 # Setup
 - Laptop: ASUS TUF Gaming A15 FA507RM_FA507RM (cyan edition)
